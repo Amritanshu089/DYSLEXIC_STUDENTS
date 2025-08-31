@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+sentencepiece
+gTTS
+python-docx
+python-pptx
+pdfplumber
